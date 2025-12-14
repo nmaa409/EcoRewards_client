@@ -1,0 +1,229 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+
+.custom-navbar a {
+  color: white !important;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: 0.3s ease-in-out;
+}
+
+.custom-navbar a:hover {
+  color: #c7ffd1 !important;
+  letter-spacing: 1px;
+}
+
+.custom-navbar .navbar-brand {
+  color: #3cf09cff !important; 
+  font-weight: bold;
+}
+
+.custom-navbar .dropdown-menu {
+  background: rgba(0,0,0,0.8) !important;
+  border: none;
+}
+
+.custom-navbar .dropdown-item {
+  color: white !important;
+}
+
+.custom-navbar .dropdown-item:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+
+
+
+
+
+
+/* إزالة السهم الصغير من القوائم المنسدلة */
+.no-caret .dropdown-toggle::after {
+  display: none !important;
+}
+
+/* تحسين مظهر الأيقونات */
+.profile-icon, .settings-icon {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  font-size: 1.5rem; /* زيادة حجم الأيقونة */
+  width: 2.5rem; /* تحديد عرض ثابت */
+  height: 2.5rem; /* تحديد ارتفاع ثابت */
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-icon:hover, .settings-icon:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: scale(1.15);
+}
+
+/* تعديل حجم SVG الداخلي */
+.profile-icon svg, .settings-icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+/* تنسيق القوائم المنسدلة */
+.navbar .dropdown-menu {
+  background-color: #f5f2f2;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  min-width: 180px;
+}
+
+.navbar .dropdown-item {
+  color: rgb(10, 10, 10) !important;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar .dropdown-divider {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+
+
+
+
+
+/* في ملف App.css */
+.dropdown-menu {
+  min-width: 220px;
+}
+
+.dropdown-header {
+  font-size: 0.85rem;
+  color: #6c757d !important;
+  padding: 0.25rem 1.5rem;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1.5rem;
+}
+
+
+
+
+
+
+
+
+
+/* تحسينات عامة */
+body.dark {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+body.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* تحسينات صندوق البحث */
+.input-group .form-control {
+  padding-right: 40px;
+  transition: all 0.3s ease;
+}
+
+.input-group .form-control:focus {
+  box-shadow: none;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.no-caret::after {
+  display: none !important;
+}
+
+.profile-icon:hover, .settings-icon:hover {
+  transform: scale(1.1);
+  transition: transform 0.2s ease;
+}
+
+/* تكييف الظلال مع الثيم */
+.bg-success {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.bg-dark {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+/* أضفه في ملف CSS العام أو في index.css */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* يمنع أي تمرير أفقي */
+}
+
+
+/* إخفاء السهم في Dropdown */
+.no-arrow .dropdown-toggle::after {
+  display: none !important;
+}
+
+
+
+.custom-navbar .navbar-brand {
+  color: #1a5e3eff !important;
+  font-weight: bold !important;
+  font-size: 1.8rem;
+}
+
+
+
+
+

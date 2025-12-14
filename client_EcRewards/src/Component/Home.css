@@ -1,0 +1,285 @@
+/* ================== General ================== */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* يمنع أي تمرير أفقي */
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+/* Light/Dark Mode */
+body.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body.dark {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+/* ================== Hero Section ================== */
+.hero-section {
+  width: 100%;
+  min-height: 90vh; /* ارتفاع مرن */
+  background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url(../Component/mm.jpg);
+  background-size: cover;        /* تغطي كامل المساحة */
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  margin: 0;
+  padding: 0;
+  border: none;
+  transition: all 0.5s ease;
+}
+
+
+
+.hero-section h1 {
+  font-weight: 800;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+  animation: fadeInText 2s ease-in-out;
+}
+
+@keyframes fadeInText {
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ================== Cards ================== */
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ================== Buttons ================== */
+.btn-hover {
+  transition: all 0.3s ease;
+}
+
+.btn-hover:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ================== Materials Boxes ================== */
+.material-box {
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 1rem;
+  border-radius: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.material-box:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* ================== Quote ================== */
+.quote-block {
+  font-style: italic;
+  color: #6c757d;
+  border-left: 5px solid #198754;
+  padding-left: 1rem;
+  margin: 2rem 0;
+  font-size: 1.25rem;
+}
+
+/* ================== Icons ================== */
+.profile-icon, .settings-icon {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-icon:hover, .settings-icon:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: scale(1.15);
+}
+
+/* SVG Icons size */
+.profile-icon svg, .settings-icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+/* ================== Dropdown ================== */
+.navbar .dropdown-menu {
+  background-color: #f5f2f2;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  min-width: 180px;
+}
+
+.navbar .dropdown-item {
+  color: rgb(10, 10, 10) !important;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar .dropdown-divider {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.no-caret::after {
+  display: none !important;
+}
+
+/* ================== Shadows ================== */
+.bg-success {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.bg-dark {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ================== Animations ================== */
+@keyframes App-logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ================== Input Fields ================== */
+.input-group .form-control {
+  padding-right: 40px;
+  transition: all 0.3s ease;
+}
+
+.input-group .form-control:focus {
+  box-shadow: none;
+  border-color: rgba(0, 0, 0, 0.25);
+}
+
+/* ================== Responsive ================== */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  .card-hover {
+    padding: 1.5rem;
+  }
+}
+
+/* ================== Extras ================== */
+/* Hover effect for all cards and buttons */
+.card-hover, .btn-hover {
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.card-hover:hover, .btn-hover:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+
+
+\\for green box
+.feature-text-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-text {
+  position: absolute;
+  width: 100%;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+.feature-text.animate-feature {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+
+
+للصور كيف طريقة عملنا 
+.how-section {
+  background: #fff;
+}
+
+.how-title {
+  font-family: "Cairo", sans-serif;
+  font-weight: 800;
+  font-size: 2.8rem;
+}
+
+.how-subtitle {
+  max-width: 600px;
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.how-card {
+  padding: 10px 20px;
+}
+
+.how-icon {
+  width: 150px;
+  height: auto;
+}
+
+.how-step-title {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.how-step-desc {
+  color: #666;
+  line-height: 1.7;
+}
+
+.learn-btn {
+  background: #14a44d;
+  color: white;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: 0.2s;
+}
+
+.learn-btn:hover {
+  background: #0d7f39;
+}
+
+
+
+
+
+
